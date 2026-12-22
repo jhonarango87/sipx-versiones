@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "publicado": "2026-12-22T23:18:53.824Z",
+  "android": {
+    "version": "1.9.1",
+    "versionCode": 191,
+    "url": "https://descargas.sipx.co/descargas/sipx-phone-1.9.1.apk",
+    "sha256": "ddaada6fef050b07820652362d374d5783d9ef8052fcfac236c68f43713faac7",
+    "urlAlterna": "https://github.com/jhonarango87/sipx-versiones/releases/latest/download/sipx-phone.apk",
+    "notas": ""
+  },
+  "escritorio": {
+    "version": "1.12.0",
+    "url": "https://descargas.sipx.co/descargas/sipx-phone-1.12.0-windows.exe",
+    "sha256": "3cbfffc2e06e26085dbb4ae984f4fe151231c7e50d92e95b50ea51bd1510e6dc",
+    "urlAlterna": "https://github.com/jhonarango87/sipx-versiones/releases/latest/download/sipx-phone-windows.exe",
+    "notas": ""
+  }
+}
